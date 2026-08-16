@@ -1,0 +1,34 @@
+{
+	"name": "open-maintenance-mode",
+	"version": "1.0.0",
+	"description": "Free, open source maintenance mode and coming soon plugin for WordPress.",
+	"author": "Saman Sedighi Rad (https://sedrad.com)",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"homepage": "https://sedrad.com",
+	"scripts": {
+		"build": "wp-scripts build --output-path=plugin/build",
+		"start": "wp-scripts start --output-path=plugin/build",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:types": "tsc --noEmit",
+		"format": "wp-scripts format src",
+		"env:start": "wp-env start",
+		"env:stop": "wp-env stop",
+		"test:js": "wp-scripts test-unit-js",
+		"test:js:watch": "wp-scripts test-unit-js --watch"
+	},
+	"devDependencies": {
+		"@types/jest": "^30.0.0",
+		"@types/react": "^19.2.18",
+		"@types/react-dom": "^19.2.4",
+		"@wordpress/api-fetch": "^7.53.0",
+		"@wordpress/components": "^39.0.0",
+		"@wordpress/core-data": "^7.53.0",
+		"@wordpress/data": "^10.53.0",
+		"@wordpress/env": "^10.39.0",
+		"@wordpress/html-entities": "^4.53.0",
+		"@wordpress/media-utils": "^5.53.0",
+		"@wordpress/scripts": "^30.27.0",
+		"typescript": "~6.0.3"
+	}
+}

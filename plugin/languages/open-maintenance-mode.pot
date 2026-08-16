@@ -1,0 +1,1124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-16T22:28:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: open-maintenance-mode\n"
+
+#: plugin/includes/class-admin-bar.php:78
+msgid "Coming soon: on"
+msgstr ""
+
+#: plugin/includes/class-admin-bar.php:79
+msgid "Maintenance: on"
+msgstr ""
+
+#: plugin/includes/class-admin-bar.php:82
+msgid "Maintenance: scheduled"
+msgstr ""
+
+#: plugin/includes/class-admin-bar.php:85
+msgid "Maintenance: window ended"
+msgstr ""
+
+#: plugin/includes/class-admin-bar.php:88
+msgid "Maintenance: disabled in wp-config"
+msgstr ""
+
+#: plugin/includes/class-admin-bar.php:91
+#: plugin/includes/class-admin.php:46
+#: plugin/build/index.js:1
+msgid "Maintenance"
+msgstr ""
+
+#: plugin/includes/class-admin.php:45
+#: plugin/build/index.js:12
+msgid "Maintenance Mode"
+msgstr ""
+
+#: plugin/includes/class-admin.php:197
+msgid "Website"
+msgstr ""
+
+#: plugin/includes/class-admin.php:202
+msgid "Source code"
+msgstr ""
+
+#: plugin/includes/class-admin.php:207
+msgid "Instagram"
+msgstr ""
+
+#: plugin/includes/class-admin.php:212
+msgid "Google Play"
+msgstr ""
+
+#: plugin/includes/class-admin.php:260
+msgid "Manage options (administrators)"
+msgstr ""
+
+#: plugin/includes/class-admin.php:261
+msgid "Edit pages (editors and up)"
+msgstr ""
+
+#: plugin/includes/class-admin.php:262
+msgid "Edit posts (contributors and up)"
+msgstr ""
+
+#: plugin/includes/class-admin.php:263
+msgid "Read (any logged-in user)"
+msgstr ""
+
+#: plugin/includes/class-admin.php:329
+msgid "Your site is showing a coming soon page to visitors."
+msgstr ""
+
+#: plugin/includes/class-admin.php:330
+msgid "Your site is in maintenance mode and is hidden from visitors."
+msgstr ""
+
+#: plugin/includes/class-admin.php:334
+msgid "Open Maintenance Mode:"
+msgstr ""
+
+#: plugin/includes/class-admin.php:337
+msgid "Manage settings"
+msgstr ""
+
+#: plugin/includes/class-admin.php:355
+msgid "Settings"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:55
+msgid "Misty forest"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:60
+msgid "Frozen lake"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:65
+msgid "Snow summit"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:70
+msgid "Pine slope"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:75
+msgid "Green valley"
+msgstr ""
+
+#: plugin/includes/class-backgrounds.php:80
+msgid "Red desert"
+msgstr ""
+
+#: plugin/includes/class-gatekeeper.php:258
+msgid "This site is currently unavailable."
+msgstr ""
+
+#: plugin/includes/class-gatekeeper.php:301
+msgid "This site is not public yet. Sign in to preview it."
+msgstr ""
+
+#: plugin/includes/class-gatekeeper.php:302
+msgid "This site is in maintenance mode. Sign in to access it."
+msgstr ""
+
+#: plugin/includes/class-renderer.php:59
+msgid "You are not allowed to preview this page."
+msgstr ""
+
+#: plugin/includes/class-renderer.php:192
+#: plugin/build/index.js:1
+msgid "Something new is on the way"
+msgstr ""
+
+#: plugin/includes/class-renderer.php:193
+#: plugin/build/index.js:1
+msgid "We will be back shortly"
+msgstr ""
+
+#: plugin/includes/class-rest.php:165
+msgid "Subscriptions are not enabled."
+msgstr ""
+
+#: plugin/includes/class-rest.php:187
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+#: plugin/includes/class-rest.php:213
+msgid "Thanks. We will let you know when the site is back."
+msgstr ""
+
+#. translators: %s: site name.
+#: plugin/includes/class-seo.php:142
+#, php-format
+msgid "%s is coming soon"
+msgstr ""
+
+#. translators: %s: site name.
+#: plugin/includes/class-seo.php:146
+#, php-format
+msgid "%s is under maintenance"
+msgstr ""
+
+#: plugin/includes/class-settings.php:63
+msgid "Open Maintenance Mode settings"
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:148
+msgid "That email address does not look right."
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:171
+msgid "We could not save your address. Please try again."
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:230
+msgid "You are not allowed to export subscribers."
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:270
+#: plugin/includes/class-subscribers.php:286
+msgid "Open Maintenance Mode subscribers"
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:314
+msgid "Maintenance page subscriptions"
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:318
+#: plugin/build/index.js:11
+msgid "Email"
+msgstr ""
+
+#: plugin/includes/class-subscribers.php:322
+msgid "Subscribed at (UTC)"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:79
+msgid "days"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:80
+msgid "hours"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:81
+msgid "minutes"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:82
+msgid "seconds"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:97
+msgid "Notify me when the site is back"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:108
+msgid "you@example.com"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:110
+msgid "Subscribe"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:115
+msgid "Leave this field empty"
+msgstr ""
+
+#: plugin/templates/maintenance-page.php:154
+msgid "Log in"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Temporary downtime. Returns HTTP 503 so search engines know to come back later."
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Coming soon"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "A site that is not launched yet. Returns HTTP 200 so the page can be indexed."
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Off — your site is public"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "On — visitors see your page"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Scheduled — not started yet"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Window ended — your site is public"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Disabled in wp-config.php by OPENMM_DISABLE"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Open Maintenance Mode by"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Maintenance page preview"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "The preview cannot be updated live here. Use Refresh to see your changes."
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Refresh"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Preview"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Colours and the headline update as you type. Refresh to see other changes, which are rendered on the server."
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Enable maintenance mode"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "While this is on, visitors see your page instead of the site."
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Mode"
+msgstr ""
+
+#: plugin/build/index.js:1
+msgid "Schedule a window"
+msgstr ""
+
+#. translators: %s: site timezone name.
+#: plugin/build/index.js:2
+#, js-format
+msgid "Times are in your site timezone (%s). The lock turns itself on and off."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Start"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "End"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Move this configuration"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Export your settings as JSON to copy them to another site, then import the file there."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Export settings"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Import settings"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "That file could not be read as settings JSON."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Imported settings are applied to the form; nothing is stored until you save."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Locked out?"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Add this line to wp-config.php to switch the lock off no matter what is configured here:"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Background"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Photo"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Gradient"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Your image"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Colours"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Layout"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Left aligned"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Centred"
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Custom CSS"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "In use"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "None"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Design tools"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Edit"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Preview at"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Desktop"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Mobile"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Everything stacked in the middle. The usual choice."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Text against the left edge, which suits longer copy."
+msgstr ""
+
+#: plugin/build/index.js:2
+#: plugin/build/index.js:3
+msgid "Solid colour"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Upload your own"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Background colour"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Gradient CSS"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Any CSS gradient value, for example: linear-gradient(135deg, #0f172a, #1e293b)"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Blur"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Darken"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Keeps text readable over a busy photo."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "These photos are public domain and ship with the plugin, so nothing loads from another server."
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Text and colours"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Text"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Accent"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Match photo"
+msgstr ""
+
+#: plugin/build/index.js:2
+msgid "Takes the accent colour from the photo and darkens it enough to keep the text readable."
+msgstr ""
+
+#. translators: %d: darkening percentage.
+#: plugin/build/index.js:3
+#, js-format
+msgid "This photo needs about %d%% darkening before light text is comfortably readable on it. Use Match photo, or raise Darken in the background editor."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Your text and background colours have low contrast. Some visitors will not be able to read this page."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "aim for at least 4.5:1"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Applied to the maintenance page only. Unbalanced braces and unclosed comments are rejected when you save, rather than being stripped out silently."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "The preview does not apply custom CSS until you save, because it is rendered on the server."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Custom CSS is only available to users who can edit CSS."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Pick a tool, or click the part of the preview you want to change."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Close"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "All settings"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Background type"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Uploaded image"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Applied to the maintenance page only. Unbalanced braces are rejected on save."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Browser tab title"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Leave empty to generate one from your site name."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Headline"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Message"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Basic HTML is allowed: links, bold, lists."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Footer"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Logo"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Replace logo"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Choose logo"
+msgstr ""
+
+#: plugin/build/index.js:3
+#: plugin/build/index.js:4
+#: plugin/build/index.js:5
+#: plugin/build/index.js:11
+msgid "Remove"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Show a countdown"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Count down to my scheduled end time"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Keeps the countdown and the schedule from disagreeing."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Count down to"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Collect email addresses"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Stored in your own database. Nothing is sent to a third party."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Form label"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Thank you message"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Social links"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Network"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "URL"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Add a link"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Show a way to log in"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Useful when the locked page is the only thing you can reach."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Login style"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "A link to wp-login.php"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "A login form on the page"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Logged-in users"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Let anyone through who can"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Or by role"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "IP addresses"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Always allow these addresses"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Plain addresses or CIDR ranges such as 192.168.1.0/24. Only the connecting address is checked; proxy headers are ignored because they can be forged."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Secret preview link"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Share this with anyone who needs to see the site without an account. Opening it once grants access for 30 days on that browser."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Copy this now. It is shown once and cannot be retrieved later."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Copying failed. Select the link and copy it manually."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Copied"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Copy link"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "The link could not be generated."
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Generate a new link"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "Generate a link"
+msgstr ""
+
+#: plugin/build/index.js:3
+msgid "A link already exists. Generating a new one immediately revokes the old one."
+msgstr ""
+
+#. translators: %d: post ID.
+#: plugin/build/index.js:4
+#, js-format
+msgid "(deleted — ID %d)"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Include children"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Choose content"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Nothing published yet."
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Showing the first 100 items. Use the search box for anything not listed."
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Done"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Content type"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Pages"
+msgstr ""
+
+#: plugin/build/index.js:4
+msgid "Browse all"
+msgstr ""
+
+#. translators: %s: comma separated list of post type names.
+#: plugin/build/index.js:5
+#, js-format
+msgid "These content types cannot be listed here because they are not exposed to the REST API: %s. Use a URL pattern to target them."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "A lone * would match your whole site. Use the scope setting for that instead."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Remove quotes and angle brackets."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Patterns normally start with / — this one will be treated as though it does."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Use * as a wildcard. It matches across slashes, so /shop/* also covers /shop/a/b."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Add pattern"
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "The test could not run."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Test a URL"
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Check what your rules do to a specific address before you rely on them."
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Test"
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Locked"
+msgstr ""
+
+#: plugin/build/index.js:5
+msgid "Public"
+msgstr ""
+
+#. translators: %s: name of the matching rule.
+#: plugin/build/index.js:6
+#, js-format
+msgid "Decided by: %s"
+msgstr ""
+
+#: plugin/build/index.js:6
+msgid "No rule matched."
+msgstr ""
+
+#. translators: %s: normalised request path.
+#: plugin/build/index.js:7
+#, js-format
+msgid "Matched path: %s"
+msgstr ""
+
+#: plugin/build/index.js:7
+msgid "This URL does not resolve to a single page or post, so only URL patterns and the archive settings apply to it."
+msgstr ""
+
+#: plugin/build/index.js:7
+msgid "This is what your rules say. The lock is not switched on right now, so the URL is reachable either way."
+msgstr ""
+
+#. translators: %d: number of pages or posts.
+#: plugin/build/index.js:8
+#, js-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of URL patterns.
+#: plugin/build/index.js:9
+#, js-format
+msgid "%d URL pattern"
+msgid_plural "%d URL patterns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugin/build/index.js:9
+msgid "and"
+msgstr ""
+
+#. translators: %s: description of the exceptions.
+#: plugin/build/index.js:10
+#, js-format
+msgid "Locking the entire site, except %s."
+msgstr ""
+
+#: plugin/build/index.js:10
+msgid "Locking the entire site."
+msgstr ""
+
+#. translators: %s: description of the locked content.
+#: plugin/build/index.js:11
+#, js-format
+msgid "Locking only %s. Everything else stays public."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Nothing is selected, so nothing will be locked."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "What should be locked?"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "The entire site, with exceptions"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Only the content I select"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Keep these public"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Anything listed here stays reachable while the rest of the site is locked."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Search for a page or post"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Or add a URL pattern"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Lock these"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Only what you list here is locked. Everything else stays public."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Always keep public"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Exceptions win over everything above."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Exception patterns"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Pages without a single address"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Search results and archives have no page to select, so they get their own switches."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Lock the front page"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Lock search results and archives"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Check your rules"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "The test runs your saved rules through the same code that handles real visitors, so save your changes first."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Beyond page views"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "A locked site still answers the REST API, feeds and XML-RPC unless you turn them off here. Without this, your posts remain readable at /wp-json/wp/v2/posts."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Require login for the REST API"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "The subscribe form and embeds keep working."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Lock RSS and Atom feeds"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Disable XML-RPC"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Search engines"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Send HTTP 503"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Tells crawlers the outage is temporary so your rankings survive it. Leave this on."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Coming soon mode always returns HTTP 200 so the page can be indexed."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Retry-After (seconds)"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Ignored when a scheduled end time is set: the remaining time is used instead."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Add a noindex tag"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Disallow crawling in robots.txt"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Turn off sitemaps"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "How the page looks when shared"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Title"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Description"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Image"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Replace image"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Choose image"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "The list could not be loaded."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "The subscribe form is switched off. Turn it on in the Content tab to start collecting addresses."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Search addresses"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Nobody has subscribed yet."
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "Subscribed (UTC)"
+msgstr ""
+
+#: plugin/build/index.js:11
+msgid "That address could not be removed."
+msgstr ""
+
+#. translators: 1: current page, 2: total pages, 3: total subscribers.
+#: plugin/build/index.js:12
+#, js-format
+msgid "Page %1$d of %2$d — %3$d total"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Previous"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Next"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Export all as CSV"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Status"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Design"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Content"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Access"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Targeting"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Surfaces & SEO"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Subscribers"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Settings saved."
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Saving failed. Please try again."
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "unsaved"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Saving…"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Save changes"
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "You have unsaved changes."
+msgstr ""
+
+#: plugin/build/index.js:12
+msgid "Everything is saved."
+msgstr ""

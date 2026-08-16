@@ -1,0 +1,40 @@
+{
+	"compilerOptions": {
+		/* Type checking only. wp-scripts transpiles through babel-loader, which
+		   strips types without ever checking them, so `tsc --noEmit` is the
+		   only thing standing between a type error and production. It runs as
+		   its own gate in scripts/Lint.ps1. */
+		"noEmit": true,
+
+		"target": "es2020",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"lib": [ "es2020", "dom", "dom.iterable" ],
+
+		/* The automatic runtime. Matches react-jsx-runtime in the generated
+		   index.asset.php dependency list. */
+		"jsx": "react-jsx",
+
+		"strict": true,
+		"noUncheckedIndexedAccess": false,
+		"noFallthroughCasesInSwitch": true,
+		"forceConsistentCasingInFileNames": true,
+
+		"allowJs": false,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+
+		/* The @wordpress/* packages are devDependencies here purely for their
+		   .d.ts files -- at runtime they are externals mapped to wp.* globals
+		   by @wordpress/dependency-extraction-webpack-plugin. Their own type
+		   coverage is uneven (components is fully typed, core-data partial,
+		   media-utils thin), and checking their internals surfaces errors we
+		   cannot fix. */
+		"skipLibCheck": true,
+
+		"types": [ "jest", "node" ]
+	},
+	"include": [ "src/**/*" ]
+}

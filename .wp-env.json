@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
+	"core": null,
+	"phpVersion": "8.2",
+	"plugins": [
+		"https://downloads.wordpress.org/plugin/plugin-check.zip"
+	],
+	"mappings": {
+		"wp-content/plugins/open-maintenance-mode": "./plugin",
+		"wp-content/mu-plugins": "./tools/mu-plugins",
+		"wp-content/omm-dev": "."
+	},
+	"port": 8888,
+	"testsPort": 8889,
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_DISPLAY": true,
+		"WP_DEBUG_LOG": true,
+		"SCRIPT_DEBUG": true
+	}
+}

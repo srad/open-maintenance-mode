@@ -1,0 +1,40 @@
+Bundled background images
+=========================
+
+Every image here is released under CC0 1.0 (Public Domain Dedication), which
+places no restrictions on use and is therefore compatible with this plugin's
+GPLv2 licence. No attribution is legally required; it is recorded anyway so
+the provenance of each file can be verified.
+
+Each file is centre-cropped to 16:9, resized to 1280x720 and encoded
+as WebP at quality 72.
+
+Misty forest (misty-forest.webp)
+  Licence : CC0 1.0
+  Source  : https://commons.wikimedia.org/wiki/File:Misty_Mountains_(Unsplash_zR40wedS1aQ).jpg
+  Shipped : 1280x720, 10 KB
+
+Frozen lake (frozen-lake.webp)
+  Licence : CC0 1.0
+  Source  : https://commons.wikimedia.org/wiki/File:Tateyama_Kurobe_Alpine_Route_-_AlpineRoute6313.jpg
+  Shipped : 1280x720, 52 KB
+
+Pine slope (pine-slope.webp)
+  Licence : CC0 1.0
+  Source  : https://commons.wikimedia.org/wiki/File:Misty_coniferous_forest_on_a_slope_(Unsplash).jpg
+  Shipped : 1280x720, 98 KB
+
+Snow summit (snow-summit.webp)
+  Licence : CC0 1.0
+  Source  : https://www.flickr.com/photos/132795455@N08/22468243722
+  Shipped : 1280x720, 55 KB
+
+Green valley (green-valley.webp)
+  Licence : CC0 1.0
+  Source  : https://www.flickr.com/photos/142289055@N04/35269123770
+  Shipped : 1280x720, 120 KB
+
+Red desert (red-desert.webp)
+  Licence : CC0 1.0
+  Source  : https://www.flickr.com/photos/42034606@N05/34444481223
+  Shipped : 1280x720, 146 KB

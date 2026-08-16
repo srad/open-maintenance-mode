@@ -1,0 +1,15 @@
+node_modules/
+vendor/
+dist/
+# Working captures from `omm.ps1 screenshots`. Only the four resized copies in
+# wporg-assets/ ship; everything here is a scratch full-size frame.
+tmp/
+.wp-env-home/
+.wp-env.override.json
+*.log
+.DS_Store
+Thumbs.db
+.devcheck/
+.phpunit.result.cache
+.idea/
+.vscode/
