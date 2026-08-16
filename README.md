@@ -1,22 +1,21 @@
+<div align="center">
+
+<img src="wporg-assets/icon-256x256.png" width="128" alt="Open Maintenance Mode">
+
 # Open Maintenance Mode
 
-A free, GPL-licensed maintenance mode and coming soon plugin for WordPress.
+**Maintenance mode and coming soon for WordPress — free, open source, no pro tier.**
 
-Copyright © 2026 [Saman Sedighi Rad](https://sedrad.com). Licensed under GPLv2 or later.
+[![WordPress](https://img.shields.io/badge/WordPress-6.5%2B-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/)
+[![Tested up to](https://img.shields.io/badge/tested%20up%20to-7.0-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/download/releases/)
+[![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/supported-versions.php)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-wp--element-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Tests](https://img.shields.io/badge/tests-123%20passing-3FB950?logo=jest&logoColor=white)](#testing)
+[![Plugin Check](https://img.shields.io/badge/Plugin%20Check-clean-3FB950?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/plugin-check/)
+[![License](https://img.shields.io/badge/license-GPLv2%2B-blue?logo=gnu&logoColor=white)](plugin/LICENSE)
 
-Everything is free. There is no pro tier and no feature held back.
-
-## Links
-
-[![Source](https://img.shields.io/badge/Source-open--maintenance--mode-181717?logo=github&logoColor=white)](https://github.com/srad/open-maintenance-mode)
-[![Website](https://img.shields.io/badge/Website-sedrad.com-0f172a?logo=firefoxbrowser&logoColor=white)](https://sedrad.com)
-[![Instagram](https://img.shields.io/badge/Instagram-sedrad__com-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/sedrad_com/)
-[![Google Play](https://img.shields.io/badge/Google%20Play-sedrad.com-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/developer?id=sedrad.com)
-
-- Source code — <https://github.com/srad/open-maintenance-mode>
-- Website — <https://sedrad.com>
-- Instagram — <https://www.instagram.com/sedrad_com/>
-- Google Play — <https://play.google.com/store/apps/developer?id=sedrad.com>
+</div>
 
 ## What makes it different
 
@@ -27,6 +26,15 @@ Most maintenance plugins get the visible part right and the invisible part wrong
 - **The REST API is closed too, if you want it.** A "locked" site normally still serves every post from `/wp-json/wp/v2/posts`.
 - **No external requests at all.** No fonts, no CDN, no analytics, no phone-home.
 - **A rule tester** that runs the same code as the gatekeeper, so it cannot tell you something different from what visitors get.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Status tab](wporg-assets/screenshot-1.png) | ![Design tab](wporg-assets/screenshot-2.png) |
+| **Status** — the main switch, mode and scheduling. | **Design** — the preview is the editor, with every tool beside it. |
+| ![Targeting tab](wporg-assets/screenshot-3.png) | ![Access tab](wporg-assets/screenshot-4.png) |
+| **Targeting** — choose what stays public, and test a URL against the rules. | **Access** — bypass roles, capabilities and the secret preview link. |
 
 ## Repository layout
 
@@ -78,44 +86,41 @@ That installs dependencies, starts WordPress, seeds test content and activates t
 
 `smoke` covers what unit tests structurally cannot see — real HTTP responses, status codes and headers against a running site. It snapshots your settings first and restores them in a `finally`, so an aborted run never leaves your dev site locked.
 
-**No gate sees the screen.** The CSS and the React render are covered by lint, build and looking — which is why `screenshots` is automated and drives all seven tabs. Every visual defect in this project has been found by eye: the blank admin screen described below passed the build, ESLint, `tsc`, 57 JS tests, 66 PHP tests, 14 smoke checks and Plugin Check. Run `screenshots` and open them.
+`test:js` covers the preview renderer, the hotspot injector, the settings merge and the local/UTC boundary in jsdom.
 
-### Type checking is its own gate
+No gate renders the admin screen. `screenshots` drives headless Chromium through all seven tabs and is the only check on the CSS and the React output.
 
-The admin is TypeScript, and `lint` runs `tsc --noEmit` as a separate step from ESLint. It has to: `@wordpress/scripts` compiles `.ts`/`.tsx` through `babel-loader`, which **strips** types without checking them. A type error compiles, bundles and ships in silence unless `tsc` runs on its own.
+## Development notes
 
-The `@wordpress/*` packages are devDependencies here purely for their `.d.ts` files — at runtime they stay externals mapped to the `wp.*` globals by `@wordpress/dependency-extraction-webpack-plugin`, so none of them are in the bundle.
+### TypeScript
 
-Their type coverage is uneven. `components` is fully typed; `core-data` is partial and its `getEntityRecord` returns a union that does not narrow by entity; `media-utils` declares `MediaUpload` with no props at all. Where a cast is unavoidable it is confined to one place with the reason written down — `src/admin/components/MediaUpload.tsx` is the clearest example, and the file to delete if upstream ever ships real types.
+`lint` runs `tsc --noEmit` as a step of its own because `@wordpress/scripts` compiles through `babel-loader`, which strips types without checking them. Without a separate `tsc` run, a type error builds and ships silently.
 
-### A note on the TypeScript pin
+The `@wordpress/*` packages are devDependencies for their `.d.ts` files only. At runtime they remain externals mapped to the `wp.*` globals by `@wordpress/dependency-extraction-webpack-plugin`, so none of them reach the bundle.
 
-`typescript` is pinned to `~6.0.3`. `@wordpress/scripts` pulls in `@typescript-eslint` 6, which pulls in `ts-api-utils` 1.x, which reads the TypeScript compiler API directly. TypeScript 7 is the Go rewrite and restructured that API, so installing it makes `lint` fail outright with a `Cannot read properties of undefined` error that looks nothing like a version problem. Do not bump it past 6 until `@wordpress/scripts` ships a newer `@typescript-eslint`.
+Their type coverage is uneven: `components` is complete, `core-data` is partial and its `getEntityRecord` returns a union that does not narrow by entity, and `media-utils` declares `MediaUpload` with no props. Casts are confined to a single place and commented — `src/admin/components/MediaUpload.tsx` is the seam to delete if upstream ships real types.
 
-### Why webpack.config.js exists
+`typescript` is pinned to `~6.0.3`. `@wordpress/scripts` depends on `@typescript-eslint` 6 and in turn `ts-api-utils` 1.x, which reads the compiler API directly. TypeScript 7 restructured that API, and installing it fails `lint` with an error unrelated in appearance to a version mismatch.
 
-It sets one thing: the entry name. Passing the entry positionally (`wp-scripts build src/admin/index.tsx`) names the output after the whole filename, so the bundle lands at `build/index.tsx.js` while `class-admin.php` enqueues `build/index.js` — the admin screen then renders blank with no error anywhere.
+### Build
 
-### Translations are extracted from the build, not from src
+`webpack.config.js` sets the entry name. A positional entry (`wp-scripts build src/admin/index.tsx`) names the output after the full filename, producing `build/index.tsx.js` while `class-admin.php` enqueues `build/index.js`.
 
-`wp i18n make-pot` has never read `.ts`/`.tsx` ([wp-cli/i18n-command#176](https://github.com/wp-cli/i18n-command/issues/176)) and it reports success when it finds nothing — so pointing it at `src/` produced a template holding only the PHP strings and left the entire admin screen untranslatable. `pot` therefore scans the compiled `plugin/build`, which is the workaround the WP-CLI docs give.
+### Translations
 
-**Run `build` before `pot`**, or you regenerate against a stale bundle. The result should hold **269** strings; if it is 55, it is scanning `src/` again.
+`wp i18n make-pot` does not read `.ts`/`.tsx` ([wp-cli/i18n-command#176](https://github.com/wp-cli/i18n-command/issues/176)) and exits successfully when it extracts nothing, so `pot` scans the compiled `plugin/build` instead of `src`. Run `build` first; the template should contain 269 strings.
 
-The cost is that JS references read `plugin/build/index.js:3`, because the bundle is minified. Source maps do not improve them on this version.
+JavaScript references therefore point at `plugin/build/index.js`, since the bundle is minified. Source maps do not improve them.
 
-### The settings object arrives incomplete
+### Settings
 
-The admin reads settings through the `root`/`site` entity, which returns the option **exactly as stored**. `Settings::merge()` — the thing that layers a stored option over the defaults — runs in `Settings::get()`, which the REST route never calls. An option written by an older version, by WP-CLI, or by anything that saved a subset is missing whole branches.
+The admin reads settings through the `root`/`site` entity, which returns the option as stored. `Settings::merge()` runs in `Settings::get()`, which REST does not call, so a stored option can be missing entire branches.
 
-`src/admin/utils/settings.ts` merges `adminData.defaults` over it once, in `App.tsx`. That is what lets every panel read `settings.content.countdown` without a guard of its own. Remove it and the admin renders blank with `can't access property "enabled"` — which is precisely how it broke once, with every gate green.
+`src/admin/utils/settings.ts` merges `adminData.defaults` over it once in `App.tsx`, which is what allows the panels to read nested settings without guarding each branch.
 
 ## Requirements
 
-- WordPress 6.5+
-- PHP 8.0+
-
-PHP 8.0 is the floor because named arguments are what let the lock engine take a single `Request_Context` instead of four same-typed positional strings that a call site can silently transpose.
+PHP 8.0 is the floor because named arguments let the lock engine take a single `Request_Context` rather than four same-typed positional strings a call site can silently transpose.
 
 ## Releasing
 
@@ -166,3 +171,18 @@ define( 'OPENMM_DISABLE', true );
 ```
 
 in `wp-config.php` switches the lock off unconditionally.
+
+## Links
+
+[![Source](https://img.shields.io/badge/Source-open--maintenance--mode-181717?logo=github&logoColor=white)](https://github.com/srad/open-maintenance-mode)
+[![Website](https://img.shields.io/badge/Website-sedrad.com-0f172a?logo=firefoxbrowser&logoColor=white)](https://sedrad.com)
+[![Instagram](https://img.shields.io/badge/Instagram-sedrad__com-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/sedrad_com/)
+[![Google Play](https://img.shields.io/badge/Google%20Play-sedrad.com-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/developer?id=sedrad.com)
+
+## Licence
+
+Copyright © 2026 [Saman Sedighi Rad](https://sedrad.com).
+
+Licensed under the [GNU General Public License v2 or later](plugin/LICENSE). You may use, modify and redistribute it, including commercially, provided derivative works remain under the same licence and ship their source.
+
+The bundled background photographs are CC0; see [`plugin/assets/backgrounds/CREDITS.txt`](plugin/assets/backgrounds/CREDITS.txt).
